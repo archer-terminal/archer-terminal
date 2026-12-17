@@ -79,3 +79,6 @@ The Archer gateway is a one-file, zero-dependency CLI for reading Robinhood Chai
 **How does full access work?** Burn 100,000 $ARCHER once from your wallet after launch, and full access is verified on-chain.
 
 **Which chain does Archer support?** Robinhood Chain, chain ID 4663.
+
+X: https://x.com/usearcherAPP
+Website: https://usearcher.app

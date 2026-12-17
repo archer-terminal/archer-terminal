@@ -82,3 +82,5 @@ The Archer gateway is a one-file, zero-dependency CLI for reading Robinhood Chai
 
 X: https://x.com/usearcherAPP
 Website: https://usearcher.app
+
+$ARCHER CA: 0xfcb932ae4f6af33161fc04fda5f982c06612d1a5
